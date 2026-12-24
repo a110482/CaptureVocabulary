@@ -223,3 +223,9 @@ vendor
 *.ipa
 fastlane/report.xml
 fastlane/README.md
+AGENTS.md
+AGENT_AGY.md
+AGENT_GROK.md
+AGENT_MATURE_FICTION.md
+DELEGATION_LOG.md
+.a2a
