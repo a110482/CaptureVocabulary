@@ -51,13 +51,15 @@ class ViewController: UIViewController {
         AVCaptureDevice.requestAccess(for: .video, completionHandler: { _ in })
         #if DEBUG
         devPanelButton()
-        test()
         
 //        return
         #endif
         do {
             try SQLCoreMigration.checkVersion() {
                 statusLabel.text = "初始化完成"
+                #if DEBUG
+                test()
+                #endif
                 mainCoordinator()
             }
         } catch {

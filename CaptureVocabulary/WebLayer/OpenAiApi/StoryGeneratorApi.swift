@@ -13,9 +13,9 @@ struct StoryGeneratorApi: OpenAiRequest {
     typealias MessageModels = StoryDataModel
     
     var parameters: [String : Any] {[
-        "model": "gpt-4o-mini",
+        "model": "gpt-6-luna",
         "response_format": [ "type": "json_object" ],
-        "max_tokens": 2000,
+        "max_completion_tokens": 2000,
         "messages": [
             [
                 "role": "system",

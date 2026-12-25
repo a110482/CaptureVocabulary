@@ -30,9 +30,9 @@ struct OpenAiSentences: OpenAiRequest {
     typealias MessageModels = SentencesModel
     
     var parameters: [String : Any] {[
-        "model": "gpt-4o-mini",
+        "model": "gpt-6-luna",
         "response_format": [ "type": "json_object" ],
-        "max_tokens": 800,
+        "max_completion_tokens": 800,
         "messages": [
             [
                 "role": "system",
